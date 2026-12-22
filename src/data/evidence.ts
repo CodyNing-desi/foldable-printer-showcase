@@ -2,7 +2,7 @@ import type { EvidenceItem } from './types'
 
 const SIM = 'sync/v2-to-v3_2_1'
 const CAD = 'round1-demo-cad'
-const BASE = 'https://github.com/CodyNing-desi/foldable-3d-printer'
+const BASE = 'https://github.com/CodyNing-desi/foldable-printer-showcase'
 
 export const EVIDENCE: EvidenceItem[] = [
   { id: 'process', title: '全方案仿真实验过程复盘', file: 'PROCESS_REVIEW.md', repoPath: 'simulation/PROCESS_REVIEW.md', branch: SIM, desc: 'V1 全过程：起点、过早推荐、独立审查、返工、最终筛选与证据等级。', plain: '整个仿真筛选过程的复盘记录：每一步做了什么、为什么做、结果可信到什么程度。' },
@@ -32,7 +32,7 @@ export const EVIDENCE: EvidenceItem[] = [
 export const EV_BY_ID = Object.fromEntries(EVIDENCE.map(e => [e.id, e]))
 
 export function githubUrl(e: EvidenceItem): string {
-  return `${BASE}/blob/${e.branch}/${e.repoPath}`
+  return `${BASE}/blob/main/public/evidence/${e.file}`
 }
 
 export const REPO_BASE = BASE
